@@ -1,0 +1,6 @@
+{
+  "name": "Buku Kecil Tentang Kita",
+  "description": "Buku cerita kenangan interaktif dari potongan chat WhatsApp, penanda memori manis sebelum dia kembali ke pondok.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
